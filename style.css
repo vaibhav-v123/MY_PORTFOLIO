@@ -1,0 +1,99 @@
+/* Basic setup */
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(120deg, #1f1c2c, #928dab);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* Prevent scrolling */
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  width: 90%;
+  max-width: 1100px;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 40px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+}
+
+/* Header */
+header {
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  color: #ffd369;
+}
+header p {
+  font-size: 1rem;
+  color: #ddd;
+}
+
+/* Content layout */
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex: 1;
+}
+
+/* Left section */
+.left {
+  width: 25%;
+  text-align: center;
+}
+.profile {
+  width: 150px;
+  height: 150px;
+  border-radius: 30%;
+  border: 3px solid white;
+  margin-bottom: 10px;
+}
+.left ul {
+  list-style: square;
+  text-align: left;
+  display: inline-block;
+}
+
+/* Right section */
+.right {
+  width: 50%;
+  text-align: center;
+}
+.right ul {
+  list-style: circle;
+  text-align: left;
+  display: inline-block;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th, td {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 6px;
+  font-size: 0.9rem;
+}
+th {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffd369;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
